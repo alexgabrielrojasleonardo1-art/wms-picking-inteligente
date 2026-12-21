@@ -1,0 +1,65 @@
+"""Modulo de dominio: Usuarios, roles y perfiles de acceso."""
+
+from .entidades import Rol, RolUsuario, Usuario
+from .excepciones import (
+    AutoOperacionNoPermitidaError,
+    CredencialesInvalidasError,
+    ErrorDominioUsuarios,
+    EscalamientoPrivilegiosError,
+    RolNoEncontradoError,
+    TokenInvalidoError,
+    UltimoAdministradorError,
+    UsuarioDuplicadoError,
+    UsuarioInactivoError,
+    UsuarioNoEncontradoError,
+    ValidacionUsuarioError,
+)
+from .permisos import (
+    DEFINICIONES_ROLES,
+    DefinicionRol,
+    MAPA_DEFINICIONES_ROLES,
+    actor_puede_acceder_recurso_operario,
+    actor_puede_consultar_usuario,
+    actor_puede_gestionar_usuarios,
+)
+from .puertos import (
+    FiltrosUsuarios,
+    ModuloUsuariosPort,
+    ParTokens,
+    ProveedorTokensPort,
+    RegistradorAuditoriaPort,
+    RepositorioRolesPort,
+    RepositorioUsuariosPort,
+    VerificadorCredencialesPort,
+)
+
+__all__ = [
+    "AutoOperacionNoPermitidaError",
+    "CredencialesInvalidasError",
+    "DEFINICIONES_ROLES",
+    "DefinicionRol",
+    "ErrorDominioUsuarios",
+    "EscalamientoPrivilegiosError",
+    "FiltrosUsuarios",
+    "MAPA_DEFINICIONES_ROLES",
+    "ModuloUsuariosPort",
+    "ParTokens",
+    "ProveedorTokensPort",
+    "RegistradorAuditoriaPort",
+    "RepositorioRolesPort",
+    "RepositorioUsuariosPort",
+    "Rol",
+    "RolNoEncontradoError",
+    "RolUsuario",
+    "TokenInvalidoError",
+    "UltimoAdministradorError",
+    "Usuario",
+    "UsuarioDuplicadoError",
+    "UsuarioInactivoError",
+    "UsuarioNoEncontradoError",
+    "ValidacionUsuarioError",
+    "VerificadorCredencialesPort",
+    "actor_puede_acceder_recurso_operario",
+    "actor_puede_consultar_usuario",
+    "actor_puede_gestionar_usuarios",
+]

@@ -1,0 +1,2 @@
+﻿id,numero_orden,operario,sku,producto,ubicacion,lote,cantidad_asignada,cantidad_confirmada,observacion,fecha
+"9802e973-974d-4331-b2a4-0321839529f3","PED-VIS-4937173","Operario Dos Pruebas QA","ELE001","Teclado USB","ALM001-P01-E01-N01","","2.000","1.000","Prueba visual QA: una unidad no localizada.","2026-12-21T17:46:28.997482+00:00"

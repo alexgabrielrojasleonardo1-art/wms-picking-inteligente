@@ -1,0 +1,42 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --wms-navy-900: #172b3a;
+  --wms-navy-700: #24475b;
+  --wms-amber-500: #e99a35;
+  --wms-canvas: #f5f6f3;
+  --wms-surface: #ffffff;
+  --wms-border: #dce2e5;
+  --wms-ink-900: #202b33;
+  --wms-ink-500: #71808a;
+  --wms-status-ok: #1f7a4d;
+  --wms-status-warn: #9a610c;
+  --wms-status-error: #b9382c;
+}
+
+@layer base {
+  html,
+  body,
+  #root {
+    height: 100%;
+  }
+
+  body {
+    font-family: "IBM Plex Sans", system-ui, -apple-system, sans-serif;
+    background-color: var(--wms-canvas);
+    color: var(--wms-ink-900);
+    font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+  }
+
+  code,
+  pre,
+  .font-mono {
+    font-family: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
